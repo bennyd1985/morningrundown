@@ -1,0 +1,84 @@
+{
+ "site": "https://bennyd1985.github.io/morningrundown/",
+ "count": 1,
+ "regions": [
+  "Europe",
+  "Indonesia",
+  "Middle East",
+  "Serbia",
+  "United States"
+ ],
+ "days": [
+  {
+   "date": "2026-11-27",
+   "label": "Friday, November 27, 2026",
+   "teaser": "A holiday storm, a deadly drone strike, and an EU budget standoff.",
+   "url": "days/2026-11-27.html",
+   "stories": [
+    {
+     "n": 1,
+     "headline": "Thanksgiving storm hits the East Coast",
+     "text": "Wind gusts of up to 70 mph and coastal flooding were reported along the Atlantic coast. More than 900,000 customers were without power Thursday evening, per PowerOutage.us. Macy's postponed its parade to Saturday, its first weather postponement.",
+     "region": "United States",
+     "radar": false,
+     "outlets": [
+      "Reuters",
+      "AP",
+      "BBC",
+      "Washington Post"
+     ]
+    },
+    {
+     "n": 2,
+     "headline": "Two Italians killed in drone attack in Kuwait",
+     "text": "Two Rheinmetall technicians died after drones targeted an air-defense site. Italy and Kuwait blame Iran. Iran denies any involvement. Iran's foreign minister offered a joint investigation.",
+     "region": "Middle East",
+     "radar": false,
+     "outlets": [
+      "Reuters",
+      "BBC",
+      "Al Jazeera",
+      "Euronews"
+     ]
+    },
+    {
+     "n": 3,
+     "headline": "EU leaders end budget summit without a deal",
+     "text": "Talks on the 2028-2034 budget followed a proposal to cut €204 billion from the draft. Macron called the proposed cuts a \"strategic mistake.\" Leaders will try again at a December summit.",
+     "region": "Europe",
+     "radar": false,
+     "outlets": [
+      "POLITICO Europe",
+      "AP",
+      "Council of the EU",
+      "Anadolu"
+     ]
+    },
+    {
+     "n": 4,
+     "headline": "Serbia sets early presidential election for Dec. 27",
+     "text": "The date was set by the Parliament speaker on Thursday. Vucic resigned the presidency in September, then lost the October parliamentary vote to a student-led movement.",
+     "region": "Serbia",
+     "radar": false,
+     "outlets": [
+      "Reuters",
+      "AP",
+      "Serbian government release"
+     ]
+    },
+    {
+     "n": 5,
+     "headline": "13 dead after flood hits illegal gold mine in West Java",
+     "text": "Officials confirmed 13 deaths; about 13 more are missing. Heavy rain caused a river to overflow into the mine shafts. Search and rescue teams are continuing the operation.",
+     "region": "Indonesia",
+     "radar": false,
+     "outlets": [
+      "BBC",
+      "Al Jazeera",
+      "Xinhua"
+     ]
+    }
+   ]
+  }
+ ]
+}

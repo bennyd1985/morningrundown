@@ -1,14 +1,85 @@
 {
  "site": "https://bennyd1985.github.io/morningrundown/",
- "count": 1,
+ "count": 2,
  "regions": [
+  "Bangladesh",
+  "Canada",
   "Europe",
   "Indonesia",
   "Middle East",
   "Serbia",
+  "Taiwan",
   "United States"
  ],
  "days": [
+  {
+   "date": "2026-11-28",
+   "label": "Saturday, November 28, 2026",
+   "teaser": "Hackers breach an Air Force cloud system, a landmark Canada ruling, and Taiwan votes.",
+   "url": "days/2026-11-28.html",
+   "stories": [
+    {
+     "n": 1,
+     "headline": "Hackers breach Air Force cloud platform",
+     "text": "Hackers got into Cloud One, the Air Force's main cloud computing platform, Reuters reported. A U.S. official confirmed the breach to NBC News. Who did it, and what data was exposed, is unclear. The Air Force said it does not comment on the security of specific systems.",
+     "region": "United States",
+     "radar": false,
+     "outlets": [
+      "Reuters",
+      "NBC News",
+      "Stars and Stripes"
+     ]
+    },
+    {
+     "n": 2,
+     "headline": "Canada's top court upholds most of Quebec's Bill 21",
+     "text": "The law bars some public workers, such as teachers and police, from wearing religious symbols on the job. The court ruled Quebec validly used the notwithstanding clause, except for members of the provincial legislature. Judges may declare such laws inconsistent with the Charter, the court said, but it made no such declaration.",
+     "region": "Canada",
+     "radar": false,
+     "outlets": [
+      "CBC News",
+      "BBC",
+      "Supreme Court of Canada"
+     ]
+    },
+    {
+     "n": 3,
+     "headline": "US disables ship trying to breach Iran blockade",
+     "text": "U.S. Central Command said an aircraft struck the stern of the Pacific Archer in the Gulf of Oman. CENTCOM said the ship's propulsion was disabled and the civilian crew was unharmed. The ship had left Iran's Bandar Abbas. The U.S. reimposed its port blockade in July.",
+     "region": "Middle East",
+     "radar": false,
+     "outlets": [
+      "Reuters",
+      "AP",
+      "DW"
+     ]
+    },
+    {
+     "n": 4,
+     "headline": "Taiwan votes in local elections watched by China",
+     "text": "Voters chose mayors and county chiefs across Taiwan's 22 cities and counties on Saturday. Taipei Mayor Chiang Wan-an (KMT) led DPP challenger Puma Shen in early vote counts. Counting continued Saturday evening; results are official once the election commission confirms them.",
+     "region": "Taiwan",
+     "radar": false,
+     "outlets": [
+      "Reuters",
+      "CNA / Focus Taiwan live results",
+      "AP"
+     ]
+    },
+    {
+     "n": 5,
+     "headline": "Garment orders shift out of Bangladesh amid unrest",
+     "text": "About $254 million in orders moved from Bangladesh to other countries Nov. 1-18, factory owners and the BGMEA said. Wage protests have caused more than $400 million in factory losses, the garment makers' group said. Garments are Bangladesh's biggest source of export earnings.",
+     "region": "Bangladesh",
+     "radar": true,
+     "outlets": [
+      "Reuters",
+      "The Daily Star",
+      "The Daily Star"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-11-27",
    "label": "Friday, November 27, 2026",

@@ -1,17 +1,91 @@
 {
  "site": "https://bennyd1985.github.io/morningrundown/",
- "count": 2,
+ "count": 3,
  "regions": [
   "Bangladesh",
   "Canada",
   "Europe",
   "Indonesia",
+  "Israel",
   "Middle East",
   "Serbia",
+  "South Atlantic",
+  "Spain",
   "Taiwan",
-  "United States"
+  "United States",
+  "Vietnam"
  ],
  "days": [
+  {
+   "date": "2026-11-29",
+   "label": "Sunday, November 29, 2026",
+   "teaser": "More than 90 aftershocks follow an LA quake, Spain votes, and a court rules on Falklands oil.",
+   "url": "days/2026-11-29.html",
+   "stories": [
+    {
+     "n": 1,
+     "headline": "Magnitude 5.0 quake shakes Los Angeles area",
+     "text": "The quake struck off Manhattan Beach at 9:30 a.m. Saturday, the USGS said, and was felt across Southern California. More than 90 aftershocks followed by Saturday night, the largest a magnitude 4.5, according to the USGS. L.A. fire officials reported no injuries in the city. Some Manhattan Beach buildings were red- or yellow-tagged.",
+     "region": "United States",
+     "radar": false,
+     "outlets": [
+      "ABC7 Los Angeles",
+      "NBC Los Angeles",
+      "USGS ShakeMap"
+     ]
+    },
+    {
+     "n": 2,
+     "headline": "Spain votes in a snap general election",
+     "text": "Prime Minister Pedro Sánchez called the vote early after parliament rejected his housing decrees. Polls suggest Alberto Núñez Feijóo's People's Party narrowly leads; it may need far-right Vox to govern. Housing costs and immigration were key issues in the campaign. Results are expected after polls close.",
+     "region": "Spain",
+     "radar": false,
+     "outlets": [
+      "BBC",
+      "Reuters explainer",
+      "AP"
+     ]
+    },
+    {
+     "n": 3,
+     "headline": "Netanyahu and Eisenkot hold unity talks",
+     "text": "On Saturday, Netanyahu offered to let rival Gadi Eisenkot serve first as prime minister in a rotation deal. The two met Sunday for about two hours. There was no immediate word on the outcome. Eisenkot was tapped to form a government after the inconclusive Oct. 27 election. He has until Dec. 6.",
+     "region": "Israel",
+     "radar": false,
+     "outlets": [
+      "Reuters",
+      "AP",
+      "Times of Israel"
+     ]
+    },
+    {
+     "n": 4,
+     "headline": "Tribunal rejects Argentina's Falklands oil bid",
+     "text": "A UN-backed sea-law tribunal voted 18-3 not to halt the Sea Lion oil project near the Falkland Islands. The tribunal said the claim turned on sovereignty over the islands, a question it could not decide. Argentina's President Javier Milei said it is not the final word. The UK called the ruling a win.",
+     "region": "South Atlantic",
+     "radar": false,
+     "outlets": [
+      "BBC",
+      "The Guardian",
+      "Reuters",
+      "ITLOS order"
+     ]
+    },
+    {
+     "n": 5,
+     "headline": "Floods swamp homes across central Vietnam",
+     "text": "Heavy rain flooded nearly 1,700 homes in Quang Ngai province on Saturday and cut off several villages. Flooding and landslides also hit Da Nang, Gia Lai, Dak Lak and Khanh Hoa, closing some roads. Why it matters: forecasters warned more heavy rain could fall through Monday, raising flash flood risks.",
+     "region": "Vietnam",
+     "radar": true,
+     "outlets": [
+      "VnExpress International",
+      "Tuoi Tre News",
+      "VOV",
+      "Quang Ngai provincial government"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "label": "Saturday, November 28, 2026",

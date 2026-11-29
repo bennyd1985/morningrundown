@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-29",
+  "date_label": "Sunday, November 29, 2026",
+  "teaser": "More than 90 aftershocks follow an LA quake, Spain votes, and a court rules on Falklands oil.",
+  "stories": [
+    {
+      "tag": "UNITED STATES",
+      "headline": "Magnitude 5.0 quake shakes Los Angeles area",
+      "lines": [
+        "The quake struck off Manhattan Beach at 9:30 a.m. Saturday, the USGS said, and was felt across Southern California.",
+        "More than 90 aftershocks followed by Saturday night, the largest a magnitude 4.5, according to the USGS.",
+        "L.A. fire officials reported no injuries in the city. Some Manhattan Beach buildings were red- or yellow-tagged."
+      ],
+      "links": [
+        {
+          "outlet": "ABC7 Los Angeles",
+          "url": "https://abc7.com/live-updates/live-50-magnitude-earthquake-rattles-manhattan-beach-area-least-40-aftershocks-recorded-seismologists-say/20096437/"
+        },
+        {
+          "outlet": "NBC Los Angeles",
+          "url": "https://www.nbclosangeles.com/news/earthquakes/live-updates-manhattan-beach-earthquake-aftershocks-shake-la/3975757/"
+        },
+        {
+          "outlet": "USGS ShakeMap",
+          "url": "https://earthquake.usgs.gov/pdl/products/urn%3Ausgs-product%3Aci%3Ashakemap%3A41581136ci%3A1795894133721/contents/download/intensity.pdf"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "SPAIN",
+      "headline": "Spain votes in a snap general election",
+      "lines": [
+        "Prime Minister Pedro Sánchez called the vote early after parliament rejected his housing decrees.",
+        "Polls suggest Alberto Núñez Feijóo's People's Party narrowly leads; it may need far-right Vox to govern.",
+        "Housing costs and immigration were key issues in the campaign. Results are expected after polls close."
+      ],
+      "links": [
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.com/news/articles/cxvg29m9393do"
+        },
+        {
+          "outlet": "Reuters explainer",
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/europe/spains-snap-election-why-it-matters-who-might-win-2026-11-26/"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "ISRAEL",
+      "headline": "Netanyahu and Eisenkot hold unity talks",
+      "lines": [
+        "On Saturday, Netanyahu offered to let rival Gadi Eisenkot serve first as prime minister in a rotation deal.",
+        "The two met Sunday for about two hours. There was no immediate word on the outcome.",
+        "Eisenkot was tapped to form a government after the inconclusive Oct. 27 election. He has until Dec. 6."
+      ],
+      "links": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/middle-east/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot-2026-11-28/"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a16233495af365228392d626d5dfb"
+        },
+        {
+          "outlet": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-meeting-on-potential-unity-government-ends-after-some-2-hours/"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "SOUTH ATLANTIC",
+      "headline": "Tribunal rejects Argentina's Falklands oil bid",
+      "lines": [
+        "A UN-backed sea-law tribunal voted 18-3 not to halt the Sea Lion oil project near the Falkland Islands.",
+        "The tribunal said the claim turned on sovereignty over the islands, a question it could not decide.",
+        "Argentina's President Javier Milei said it is not the final word. The UK called the ruling a win."
+      ],
+      "links": [
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.com/news/articles/c84gnq3qq9rno"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.devdiscourse.com/article/international/4013448-reuters-world-news-summary"
+        },
+        {
+          "outlet": "ITLOS order",
+          "url": "https://www.itlos.org/fileadmin/itlos/documents/cases/37/Order_281126/C37_Order_28.11.2026_orig.pdf"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "UNDER THE RADAR",
+      "headline": "Floods swamp homes across central Vietnam",
+      "lines": [
+        "Heavy rain flooded nearly 1,700 homes in Quang Ngai province on Saturday and cut off several villages.",
+        "Flooding and landslides also hit Da Nang, Gia Lai, Dak Lak and Khanh Hoa, closing some roads.",
+        "Why it matters: forecasters warned more heavy rain could fall through Monday, raising flash flood risks."
+      ],
+      "links": [
+        {
+          "outlet": "VnExpress International",
+          "url": "https://e.vnexpress.net/news/news/environment/nearly-1-700-homes-underwater-as-torrential-rain-lashes-central-vietnam-5149988.html"
+        },
+        {
+          "outlet": "Tuoi Tre News",
+          "url": "https://news.tuoitre.vn/heavy-rain-floods-homes-isolates-nearly-1000-households-in-central-vietnam-10326112816163642.htm"
+        },
+        {
+          "outlet": "VOV",
+          "url": "https://english.vov.vn/en/society/central-vietnam-battles-flooding-as-heavy-rain-continues-thousands-of-homes-inundated-post1354169.vov"
+        },
+        {
+          "outlet": "Quang Ngai provincial government",
+          "url": "https://quangngai.gov.vn/en/news/local-news/heavy-rains-trigger-widespread-flooding-in-quang-ngai-1-691-houses-submerged.html"
+        }
+      ],
+      "bare_outlets": [],
+      "radar": true,
+      "region": "Vietnam"
+    }
+  ]
+}

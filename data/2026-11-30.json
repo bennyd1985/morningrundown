@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-30",
+  "date_label": "Monday, November 30, 2026",
+  "teaser": "Congo's Ebola deaths pass 6,000, Spain's right wins a majority, and Duterte goes on trial.",
+  "stories": [
+    {
+      "tag": "SPAIN",
+      "headline": "Spain's right wins a parliamentary majority",
+      "lines": [
+        "Provisional results give Alberto Núñez Feijóo's People's Party 132 seats and far-right Vox 52, together above the 176 needed.",
+        "Prime Minister Pedro Sánchez conceded and said he is stepping down as leader of the Socialist Party.",
+        "Turnout was about 79.5%, the highest since 1982. The new parliament meets Dec. 23."
+      ],
+      "links": [
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmly52nyq0ldo"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/spain-election-pedro-sanchez-immigration-a28f1964d1f2be3d8231b1cec95be3b3"
+        },
+        {
+          "outlet": "RTVE results",
+          "url": "https://resultados-elecciones.rtve.es/generales/2026/congreso"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "UNITED STATES",
+      "headline": "Magnitude 7.4 quake strikes off Alaska's Aleutians",
+      "lines": [
+        "The quake hit near the remote Rat Islands on Sunday evening local time, the USGS said.",
+        "A tsunami warning for parts of the Aleutian and Pribilof Islands was downgraded, then canceled.",
+        "Officials said no tsunami was observed and there was no threat to the West Coast. Aftershocks followed."
+      ],
+      "links": [
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/alaska-earthquake-tsunami-warning-5c3753712fb3ece2d82b831677d5feb3"
+        },
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.com/news/articles/cq39g7dxl293o"
+        },
+        {
+          "outlet": "Alaska's News Source / KTUU",
+          "url": "https://www.alaskasnewssource.com/2026/11/30/74-magnitude-earthquake-triggers-tsunami-warning/"
+        },
+        {
+          "outlet": "NWS National Tsunami Warning Center final message",
+          "url": "https://www.tsunami.gov/events/PAAQ/2026/11/30/tpaoox/4/WEAK51/WEAK51.txt"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "PHILIPPINES",
+      "headline": "Duterte pleads not guilty as ICC trial opens",
+      "lines": [
+        "Former Philippine President Rodrigo Duterte, 81, denied three counts of crimes against humanity in The Hague.",
+        "Prosecutors allege he backed killings in his \"war on drugs.\" His lawyers dispute the charges.",
+        "He is the first former Asian leader tried at the ICC. Prosecutors plan to call about 100 witnesses."
+      ],
+      "links": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/asia-pacific/ex-philippine-leader-duterte-faces-icc-murder-trial-2026-11-30/"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/duterte-court-icc-philippines-trial-killings-drugs-4912533fb7e183204bdc1ee62f28a49e"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+        },
+        {
+          "outlet": "ICC Q&A",
+          "url": "https://www.icc-cpi.int/sites/default/files/2026-11/2026-11-duterte-qa-eng.pdf"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "DR CONGO",
+      "headline": "Congo's Ebola death toll passes 6,000",
+      "lines": [
+        "Health authorities have recorded 6,025 deaths and 12,254 confirmed cases since the outbreak was declared in May.",
+        "It is caused by the Bundibugyo strain, which has no approved vaccine. Uganda began a vaccine trial Friday.",
+        "The WHO says armed violence in eastern Congo is one of the biggest obstacles to the response."
+      ],
+      "links": [
+        {
+          "outlet": "Reuters via The Independent",
+          "url": "https://www.independent.co.uk/news/world/africa/ebola-outbreak-deaths-deadliest-bundibugyo-b3093470.html"
+        },
+        {
+          "outlet": "Euronews with AFP",
+          "url": "https://www.euronews.com/health/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response"
+        },
+        {
+          "outlet": "Xinhua",
+          "url": "https://english.news.cn/20261130/55c1c8e5bb094f9da7370c62ca308671/c.html"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "UNDER THE RADAR",
+      "headline": "Chile holds 14 French runners over geoglyph",
+      "lines": [
+        "Police arrested 14 French runners on suspicion of damaging the Giant of Tarapacá, a protected ancient geoglyph.",
+        "Video showed them on the restricted hill. Their sponsor apologized but says they never touched the figure.",
+        "Why it matters: the site is a national monument. A court held them to Wednesday while experts check for damage."
+      ],
+      "links": [
+        {
+          "outlet": "La Tercera",
+          "url": "https://www.latercera.com/nacional/noticia/amplian-hasta-el-miercoles-detencion-de-14-deportistas-franceses-investigados-por-danos-al-gigante-de-tarapaca/"
+        },
+        {
+          "outlet": "CNN Chile with EFE",
+          "url": "https://www.cnnchile.com/pais/detienen-en-calama-a-14-franceses-por-presuntos-danos-al-gigante-de-tarapaca/"
+        },
+        {
+          "outlet": "The Guardian with AFP",
+          "url": "https://www.theguardian.com/world/2026/nov/30/chile-arrests-french-runners-trespassing-giant-of-tarapaca-atacama-desert"
+        },
+        {
+          "outlet": "T13",
+          "url": "https://www.t13.cl/noticia/nacional/detienen-14-corredores-franceses-ingresaron-al-cerro-del-gigante-tarapaca-para-29-11-2026"
+        }
+      ],
+      "bare_outlets": [],
+      "radar": true,
+      "region": "Chile"
+    }
+  ]
+}

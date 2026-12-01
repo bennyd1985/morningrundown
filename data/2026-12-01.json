@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-01",
+  "date_label": "Tuesday, December 1, 2026",
+  "teaser": "Kim makes North Korea's first state visit to China since 1982, and a judge pauses a military execution.",
+  "stories": [
+    {
+      "tag": "CHINA",
+      "headline": "Kim Jong Un arrives in Beijing for state visit",
+      "lines": [
+        "North Korean leader Kim Jong Un arrived in Beijing by armored train Tuesday and met President Xi Jinping.",
+        "It is the first state visit to China by a North Korean leader since Kim Il Sung in 1982.",
+        "Kim is expected home Thursday. The visit comes before Xi's expected meeting with President Trump at the G20 this month."
+      ],
+      "links": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/"
+        },
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"
+        },
+        {
+          "outlet": "Xinhua",
+          "url": "https://english.news.cn/20261201/f8540403ee78436eae1e5d9362da71b5/c.html"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "UNITED STATES",
+      "headline": "Judge pauses Fort Hood shooter's execution",
+      "lines": [
+        "A federal judge in Kansas paused Thursday's planned firing-squad execution of former Army Maj. Nidal Hasan.",
+        "Hasan was convicted of killing 13 people at Fort Hood, Texas, in 2009. It would have been the first U.S. military execution since 1961.",
+        "The judge gave him until June 1, 2027, to file a federal challenge. The Justice Department is appealing."
+      ],
+      "links": [
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-443201f980dbeb3b5a81c2230861853b"
+        },
+        {
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/US/fort-hood-shooter-nidal-hasan-due-court-bid/story?id=138527586"
+        },
+        {
+          "outlet": "Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/11/30/judge-halts-fort-hood-shooters-execution-three-days-before-firing-squad/"
+        },
+        {
+          "outlet": "Law Dork / Chris Geidner",
+          "url": "https://www.lawdork.com/p/breaking-federal-court-blocks-trump"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "UNITED STATES",
+      "headline": "Southern California braces for rare flood threat",
+      "lines": [
+        "Forecasters set a rare Level 4 of 4 flood risk around Los Angeles as a powerful storm arrives Tuesday.",
+        "Evacuation orders took effect for high-risk homes near the Palisades, Hurst and Sunset burn scars and parts of Orange County.",
+        "Los Angeles Mayor Karen Bass urged residents to consider working from home and to stay off the roads."
+      ],
+      "links": [
+        {
+          "outlet": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/story/2026-11-30/socal-superstorm-evacuations-safety-warnings"
+        },
+        {
+          "outlet": "ABC7 Los Angeles live updates",
+          "url": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/"
+        },
+        {
+          "outlet": "USA Today via centraloregondaily.com",
+          "url": "https://www.centraloregondaily.com/news/nation-world/los-angeles-prepares-for-powerful-cyclone-life-threatening-flooding/article_02ce4cf4-9661-50cb-89c7-fe92d0ffb9ec.html"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/california-weather-storm-rains-los-angeles-26eaeee8b38d9e61d6b90cce7aee36b5"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "SWEDEN",
+      "headline": "Sweden's parliament gives Kristersson a new term",
+      "lines": [
+        "Lawmakers approved Ulf Kristersson as prime minister Monday, ending more than two months of talks after September's election.",
+        "The vote was 127 for and 158 against, with 63 abstaining. A nominee is rejected only if 175 lawmakers vote no.",
+        "He will lead a four-party minority government after the Centre Party left the left-leaning bloc to back him."
+      ],
+      "links": [
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/sweden-government-4f34d81527cdd5419b84eca32bc09f17"
+        },
+        {
+          "outlet": "Anadolu Morning Briefing",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449"
+        },
+        {
+          "outlet": "Sveriges riksdag official result",
+          "url": "https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "UNDER THE RADAR",
+      "headline": "Brazil judge orders more help against Amazon fires",
+      "lines": [
+        "Supreme Court Justice Flávio Dino gave the federal government five days to step up firefighting in Pará and Maranhão.",
+        "He ordered use of the National Force, firefighters from other states and the armed forces as needed. Pará logged 13,234 fire hotspots Nov. 1-28.",
+        "Why it matters: Amazonas state says smoke from Pará is fouling the air in Manaus. The government must report back to the court."
+      ],
+      "links": [
+        {
+          "outlet": "AFP",
+          "url": "https://www.afp.com/en/judge-orders-brazil-step-fight-against-forest-fires"
+        },
+        {
+          "outlet": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/dino-da-5-dias-para-uniao-reforcar-combate-a-queimadas-no-para-e-maranhao/"
+        },
+        {
+          "outlet": "O Globo",
+          "url": "https://oglobo.globo.com/brasil/noticia/2026/11/30/dino-da-cinco-dias-para-governo-federal-reforcar-combate-a-queimadas-no-para-e-no-maranhao.ghtml"
+        },
+        {
+          "outlet": "G1",
+          "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/30/laudo-no-stf-aponta-que-fumaca-de-queimadas-no-para-encobriu-manaus-e-piorou-qualidade-do-ar.ghtml"
+        }
+      ],
+      "bare_outlets": [],
+      "radar": true,
+      "region": "Brazil"
+    }
+  ]
+}

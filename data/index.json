@@ -1,10 +1,12 @@
 {
  "site": "https://bennyd1985.github.io/morningrundown/",
- "count": 4,
+ "count": 5,
  "regions": [
   "Bangladesh",
+  "Brazil",
   "Canada",
   "Chile",
+  "China",
   "DR Congo",
   "Europe",
   "Indonesia",
@@ -14,11 +16,85 @@
   "Serbia",
   "South Atlantic",
   "Spain",
+  "Sweden",
   "Taiwan",
   "United States",
   "Vietnam"
  ],
  "days": [
+  {
+   "date": "2026-12-01",
+   "label": "Tuesday, December 1, 2026",
+   "teaser": "Kim makes North Korea's first state visit to China since 1982, and a judge pauses a military execution.",
+   "url": "days/2026-12-01.html",
+   "stories": [
+    {
+     "n": 1,
+     "headline": "Kim Jong Un arrives in Beijing for state visit",
+     "text": "North Korean leader Kim Jong Un arrived in Beijing by armored train Tuesday and met President Xi Jinping. It is the first state visit to China by a North Korean leader since Kim Il Sung in 1982. Kim is expected home Thursday. The visit comes before Xi's expected meeting with President Trump at the G20 this month.",
+     "region": "China",
+     "radar": false,
+     "outlets": [
+      "Reuters",
+      "NBC News",
+      "AP",
+      "Xinhua"
+     ]
+    },
+    {
+     "n": 2,
+     "headline": "Judge pauses Fort Hood shooter's execution",
+     "text": "A federal judge in Kansas paused Thursday's planned firing-squad execution of former Army Maj. Nidal Hasan. Hasan was convicted of killing 13 people at Fort Hood, Texas, in 2009. It would have been the first U.S. military execution since 1961. The judge gave him until June 1, 2027, to file a federal challenge. The Justice Department is appealing.",
+     "region": "United States",
+     "radar": false,
+     "outlets": [
+      "AP",
+      "ABC News",
+      "Washington Post",
+      "Law Dork / Chris Geidner"
+     ]
+    },
+    {
+     "n": 3,
+     "headline": "Southern California braces for rare flood threat",
+     "text": "Forecasters set a rare Level 4 of 4 flood risk around Los Angeles as a powerful storm arrives Tuesday. Evacuation orders took effect for high-risk homes near the Palisades, Hurst and Sunset burn scars and parts of Orange County. Los Angeles Mayor Karen Bass urged residents to consider working from home and to stay off the roads.",
+     "region": "United States",
+     "radar": false,
+     "outlets": [
+      "Los Angeles Times",
+      "ABC7 Los Angeles live updates",
+      "USA Today via centraloregondaily.com",
+      "AP"
+     ]
+    },
+    {
+     "n": 4,
+     "headline": "Sweden's parliament gives Kristersson a new term",
+     "text": "Lawmakers approved Ulf Kristersson as prime minister Monday, ending more than two months of talks after September's election. The vote was 127 for and 158 against, with 63 abstaining. A nominee is rejected only if 175 lawmakers vote no. He will lead a four-party minority government after the Centre Party left the left-leaning bloc to back him.",
+     "region": "Sweden",
+     "radar": false,
+     "outlets": [
+      "The Guardian",
+      "AP",
+      "Anadolu Morning Briefing",
+      "Sveriges riksdag official result"
+     ]
+    },
+    {
+     "n": 5,
+     "headline": "Brazil judge orders more help against Amazon fires",
+     "text": "Supreme Court Justice Flávio Dino gave the federal government five days to step up firefighting in Pará and Maranhão. He ordered use of the National Force, firefighters from other states and the armed forces as needed. Pará logged 13,234 fire hotspots Nov. 1-28. Why it matters: Amazonas state says smoke from Pará is fouling the air in Manaus. The government must report back to the court.",
+     "region": "Brazil",
+     "radar": true,
+     "outlets": [
+      "AFP",
+      "CNN Brasil",
+      "O Globo",
+      "G1"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "label": "Monday, November 30, 2026",

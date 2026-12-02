@@ -1,6 +1,6 @@
 {
  "site": "https://bennyd1985.github.io/morningrundown/",
- "count": 5,
+ "count": 6,
  "regions": [
   "Bangladesh",
   "Brazil",
@@ -12,6 +12,7 @@
   "Indonesia",
   "Israel",
   "Middle East",
+  "Papua New Guinea",
   "Philippines",
   "Serbia",
   "South Atlantic",
@@ -22,6 +23,79 @@
   "Vietnam"
  ],
  "days": [
+  {
+   "date": "2026-12-02",
+   "label": "Wednesday, December 2, 2026",
+   "teaser": "Warren Buffett dies at 96, baseball locks out its players, and Papua New Guinea rejects Bougainville's independence bid.",
+   "url": "days/2026-12-02.html",
+   "stories": [
+    {
+     "n": 1,
+     "headline": "Investor Warren Buffett dies at 96",
+     "text": "Berkshire Hathaway said Tuesday that Buffett, its longtime leader and chairman emeritus, died peacefully at age 96. He turned a struggling textile mill into one of the world's largest conglomerates, with brands such as Geico and Duracell. He pledged to give away 99% of his fortune. He handed the chairman's role to his son Howard in September.",
+     "region": "United States",
+     "radar": false,
+     "outlets": [
+      "AP",
+      "ABC News",
+      "BBC",
+      "Berkshire Hathaway release"
+     ]
+    },
+    {
+     "n": 2,
+     "headline": "Eisenkot nears deal to replace Netanyahu",
+     "text": "Opposition leader Gadi Eisenkot said Tuesday he has coalition deals with all parties in his bloc, including Naftali Bennett's. The bloc holds 48 of parliament's 120 seats, short of the 61 needed for a majority. He is seeking support or abstentions from parties outside the bloc, including Arab-led parties, to take office.",
+     "region": "Israel",
+     "radar": false,
+     "outlets": [
+      "Reuters",
+      "AP",
+      "Washington Post",
+      "Anadolu Morning Briefing"
+     ]
+    },
+    {
+     "n": 3,
+     "headline": "Supreme Court hears AR-15 ban challenge",
+     "text": "The justices hear arguments Wednesday on bans of AR-15-style rifles in Connecticut and Cook County, Illinois. Challengers say the rifles are widely owned for lawful uses and are protected by the Second Amendment. Connecticut and Cook County say the weapons are unusually dangerous and can be regulated.",
+     "region": "United States",
+     "radar": false,
+     "outlets": [
+      "AP",
+      "SCOTUSblog",
+      "WFSB Hartford",
+      "CT Insider"
+     ]
+    },
+    {
+     "n": 4,
+     "headline": "MLB locks out players in salary cap fight",
+     "text": "Major League Baseball locked out its players early Wednesday after their labor contract expired. Owners want a salary cap and floor from 2028: a $258.2 million cap and $180.2 million floor. The union opposes a cap. Signings and trades are frozen. It is the sport's 10th work stoppage and its second lockout in five years.",
+     "region": "United States",
+     "radar": false,
+     "outlets": [
+      "AP",
+      "ABC News",
+      "MLB.com"
+     ]
+    },
+    {
+     "n": 5,
+     "headline": "PNG lawmakers reject Bougainville independence",
+     "text": "Papua New Guinea's parliament voted 81-25 against ratifying Bougainville's 2019 referendum, in which 97.7% backed independence. Ratification needed three-quarters of lawmakers. PM James Marape proposed 15 years of self-government before parliament revisits it. Why it matters: the vote was the last step of a peace process after a 1990s civil war. Bougainville's leaders say they will keep pursuing independence.",
+     "region": "Papua New Guinea",
+     "radar": true,
+     "outlets": [
+      "ABC Australia",
+      "RNZ",
+      "Al Jazeera",
+      "Reuters feed via ThePrint",
+      "ABC (Australia)"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "label": "Tuesday, December 1, 2026",

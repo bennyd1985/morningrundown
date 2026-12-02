@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-02",
+  "date_label": "Wednesday, December 2, 2026",
+  "teaser": "Warren Buffett dies at 96, baseball locks out its players, and Papua New Guinea rejects Bougainville's independence bid.",
+  "stories": [
+    {
+      "tag": "UNITED STATES",
+      "headline": "Investor Warren Buffett dies at 96",
+      "lines": [
+        "Berkshire Hathaway said Tuesday that Buffett, its longtime leader and chairman emeritus, died peacefully at age 96.",
+        "He turned a struggling textile mill into one of the world's largest conglomerates, with brands such as Geico and Duracell.",
+        "He pledged to give away 99% of his fortune. He handed the chairman's role to his son Howard in September."
+      ],
+      "links": [
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0"
+        },
+        {
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"
+        },
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.com/news/articles/cjqqwk5j03ko"
+        },
+        {
+          "outlet": "Berkshire Hathaway release",
+          "url": "https://berkshirehathaway.com/news/dec0126.pdf"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "ISRAEL",
+      "headline": "Eisenkot nears deal to replace Netanyahu",
+      "lines": [
+        "Opposition leader Gadi Eisenkot said Tuesday he has coalition deals with all parties in his bloc, including Naftali Bennett's.",
+        "The bloc holds 48 of parliament's 120 seats, short of the 61 needed for a majority.",
+        "He is seeking support or abstentions from parties outside the bloc, including Arab-led parties, to take office."
+      ],
+      "links": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/israels-eisenkot-reaches-coalition-agreement-with-centre-right-political-party-2026-12-01/"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/israel-netanyahu-election-eisenkot-knesset-c4089e0adcd2e751120e7f21deadbf83"
+        },
+        {
+          "outlet": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/01/israeli-opposition-parties-near-final-agreement-coalition-oust-netanyahu/"
+        },
+        {
+          "outlet": "Anadolu Morning Briefing",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "UNITED STATES",
+      "headline": "Supreme Court hears AR-15 ban challenge",
+      "lines": [
+        "The justices hear arguments Wednesday on bans of AR-15-style rifles in Connecticut and Cook County, Illinois.",
+        "Challengers say the rifles are widely owned for lawful uses and are protected by the Second Amendment.",
+        "Connecticut and Cook County say the weapons are unusually dangerous and can be regulated."
+      ],
+      "links": [
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/supreme-court-assault-weapons-bans-trump-administration-7371d9a97111adb88f681d051bdff427"
+        },
+        {
+          "outlet": "SCOTUSblog",
+          "url": "https://www.scotusblog.com/2026/11/court-to-hear-major-gun-rights-case-on-whether-ar-15s-and-similar-semiautomatic-rifles-can-be-ba/"
+        },
+        {
+          "outlet": "WFSB Hartford",
+          "url": "https://www.wfsb.com/2026/12/02/supreme-court-arguments-set-wednesday-challenge-connecticuts-assault-weapons-ban/"
+        },
+        {
+          "outlet": "CT Insider",
+          "url": "https://www.ctinsider.com/news/article/supreme-court-connecticut-ar-15-ban-22558351.php"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "UNITED STATES",
+      "headline": "MLB locks out players in salary cap fight",
+      "lines": [
+        "Major League Baseball locked out its players early Wednesday after their labor contract expired.",
+        "Owners want a salary cap and floor from 2028: a $258.2 million cap and $180.2 million floor. The union opposes a cap.",
+        "Signings and trades are frozen. It is the sport's 10th work stoppage and its second lockout in five years."
+      ],
+      "links": [
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/mlb-lockout-220b246da55c482cba2f517a3cf3e371"
+        },
+        {
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/amp/GMA/Culture/mlb-lockout-salary-cap-dispute-halt-baseball/story?id=138561073"
+        },
+        {
+          "outlet": "MLB.com",
+          "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
+        }
+      ],
+      "bare_outlets": []
+    },
+    {
+      "tag": "UNDER THE RADAR",
+      "headline": "PNG lawmakers reject Bougainville independence",
+      "lines": [
+        "Papua New Guinea's parliament voted 81-25 against ratifying Bougainville's 2019 referendum, in which 97.7% backed independence.",
+        "Ratification needed three-quarters of lawmakers. PM James Marape proposed 15 years of self-government before parliament revisits it.",
+        "Why it matters: the vote was the last step of a peace process after a 1990s civil war. Bougainville's leaders say they will keep pursuing independence."
+      ],
+      "links": [
+        {
+          "outlet": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"
+        },
+        {
+          "outlet": "RNZ",
+          "url": "https://www.rnz.co.nz/news/pacific/2953407/png-mps-reject-ratification-of-bougainville-independence-vote"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence"
+        },
+        {
+          "outlet": "Reuters feed via ThePrint",
+          "url": "https://theprint.in/world/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid/3114935/"
+        }
+      ],
+      "bare_outlets": [
+        "ABC (Australia)"
+      ],
+      "radar": true,
+      "region": "Papua New Guinea"
+    }
+  ]
+}

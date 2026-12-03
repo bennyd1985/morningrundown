@@ -1,6 +1,6 @@
 {
  "site": "https://bennyd1985.github.io/morningrundown/",
- "count": 6,
+ "count": 7,
  "regions": [
   "Bangladesh",
   "Brazil",
@@ -12,10 +12,13 @@
   "Indonesia",
   "Israel",
   "Middle East",
+  "Nepal",
   "Papua New Guinea",
   "Philippines",
+  "Science",
   "Serbia",
   "South Atlantic",
+  "South Korea",
   "Spain",
   "Sweden",
   "Taiwan",
@@ -23,6 +26,79 @@
   "Vietnam"
  ],
  "days": [
+  {
+   "date": "2026-12-03",
+   "label": "Thursday, December 3, 2026",
+   "teaser": "Nepal declares 3,915 missing flood victims dead, Gaia finds the closest known black hole, and an Epstein files bill heads to Trump.",
+   "url": "days/2026-12-03.html",
+   "stories": [
+    {
+     "n": 1,
+     "headline": "Congress sends Epstein files bill to Trump",
+     "text": "The Senate passed the bill by voice vote Wednesday with no objections, a day after the House approved it 419-4. It would let state attorneys general, Epstein survivors and members of Congress sue the Justice Department over withheld records. It is not yet clear whether President Trump will sign it. He signed an earlier Epstein files law last year.",
+     "region": "United States",
+     "radar": false,
+     "outlets": [
+      "AP",
+      "ABC News",
+      "Washington Post",
+      "Sen. Jack Reed release"
+     ]
+    },
+    {
+     "n": 2,
+     "headline": "Nepal declares 3,915 flood missing dead",
+     "text": "Nepal's disaster authority declared dead 3,915 people missing since August's floods, including 623 foreigners from 19 countries. The step raises Nepal's official death toll from the disaster to more than 5,300. It lets families get death certificates and seek compensation. Nepal changed its laws to allow the declaration.",
+     "region": "Nepal",
+     "radar": false,
+     "outlets": [
+      "AP",
+      "AFP via The Hindu",
+      "The Annapurna Express",
+      "Al Jazeera Arabic"
+     ]
+    },
+    {
+     "n": 3,
+     "headline": "Court upholds ex-first lady's 5-year sentence",
+     "text": "South Korea's Supreme Court on Thursday upheld the five-year prison term of Kim Keon Hee, wife of former President Yoon Suk Yeol. She was convicted of accepting luxury gifts, including jewelry, in exchange for help with appointments and other favors. The court also kept her acquittals over a watch and a painting replica, dismissing appeals from both sides.",
+     "region": "South Korea",
+     "radar": false,
+     "outlets": [
+      "The Korea Herald",
+      "Korea JoongAng Daily",
+      "SBS",
+      "AP"
+     ]
+    },
+    {
+     "n": 4,
+     "headline": "Gaia releases most detailed Milky Way map",
+     "text": "The European Space Agency released Gaia's biggest data set Wednesday: 1.5 trillion observations of 2.8 billion stars and other objects. It adds 23 newly found dormant black holes, including the closest known to Earth, about 650 light-years away. Astronomers also flagged thousands of possible new planets. The telescope stopped observing in 2025.",
+     "region": "Science",
+     "radar": false,
+     "outlets": [
+      "Nature",
+      "The Guardian",
+      "New Scientist",
+      "ESA release"
+     ]
+    },
+    {
+     "n": 5,
+     "headline": "B.C. seeks delay in Indigenous rights case",
+     "text": "British Columbia asked Canada's Supreme Court on Wednesday to delay an appeal tied to its Indigenous rights law until after the spring 2027 legislative session. The new Conservative government plans to repeal the law, known as DRIPA, saying it creates economic uncertainty. First Nations leaders oppose repeal. Why it matters: the law commits B.C. to align its laws with a UN Indigenous rights declaration. The province says repeal would make the case moot.",
+     "region": "Canada",
+     "radar": true,
+     "outlets": [
+      "Canadian Press via CBC News",
+      "Black Press via The Free Press",
+      "Prince George Citizen",
+      "B.C. government statement"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "label": "Wednesday, December 2, 2026",

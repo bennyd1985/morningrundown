@@ -1,18 +1,20 @@
 {
  "site": "https://bennyd1985.github.io/morningrundown/",
- "count": 7,
+ "count": 8,
  "regions": [
   "Bangladesh",
   "Brazil",
   "Canada",
   "Chile",
   "China",
+  "Climate",
   "DR Congo",
   "Europe",
   "Indonesia",
   "Israel",
   "Middle East",
   "Nepal",
+  "New Mexico, US",
   "Papua New Guinea",
   "Philippines",
   "Science",
@@ -22,10 +24,82 @@
   "Spain",
   "Sweden",
   "Taiwan",
+  "US Economy",
   "United States",
   "Vietnam"
  ],
  "days": [
+  {
+   "date": "2026-12-04",
+   "label": "Friday, December 4, 2026",
+   "teaser": "US jobless claims hit their lowest since 1969, Nvidia's CEO tells senators chips are being smuggled, and a record El Niño is set to last into 2027.",
+   "url": "days/2026-12-04.html",
+   "stories": [
+    {
+     "n": 1,
+     "headline": "Nvidia's Huang says chips are being smuggled",
+     "text": "Nvidia CEO Jensen Huang told the Senate Banking Committee Thursday he believes computers containing Nvidia chips are being smuggled into China. He said Nvidia has not sold restricted chips to any customer it believed would divert them, and found no evidence Megaspeed did so. Senators from both parties questioned him for about three hours, including on his relationship with a former Megaspeed executive.",
+     "region": "United States",
+     "radar": false,
+     "outlets": [
+      "BBC",
+      "Reuters",
+      "AP",
+      "Huang's written testimony"
+     ]
+    },
+    {
+     "n": 2,
+     "headline": "US jobless claims fall to lowest since 1969",
+     "text": "New claims for unemployment benefits fell to 181,000 in the week ended Nov. 28, the Labor Department said Thursday. That is the lowest level since May 1969. The four-week average, which smooths out swings, fell to 194,000. Economists noted the week included Thanksgiving, when the weekly data can be volatile.",
+     "region": "US Economy",
+     "radar": false,
+     "outlets": [
+      "Reuters via Investing.com",
+      "AP",
+      "Axios",
+      "Labor Department release"
+     ]
+    },
+    {
+     "n": 3,
+     "headline": "Record El Niño expected to last into 2027",
+     "text": "The UN's World Meteorological Organization says the current El Niño is the strongest since modern records began in 1950. It puts the chance of El Niño conditions lasting through March 2027 at near 100%, and through May at 80%. It is forecast to peak in December or January, with effects on heat, rain and drought expected well into 2027.",
+     "region": "Climate",
+     "radar": false,
+     "outlets": [
+      "Reuters",
+      "CBC News",
+      "WMO release"
+     ]
+    },
+    {
+     "n": 4,
+     "headline": "Denmark joins France on nuclear deterrence",
+     "text": "Danish Prime Minister Mette Frederiksen and French President Emmanuel Macron signed a declaration on nuclear deterrence cooperation Thursday in Paris. Frederiksen pointed to a growing threat from Russia. Denmark said in March the plan does not mean nuclear weapons on Danish soil. Germany, Poland and Sweden are among the countries that have joined France's offer.",
+     "region": "Europe",
+     "radar": false,
+     "outlets": [
+      "Reuters",
+      "France 24 with AFP via Yahoo Actualites",
+      "Elysee joint declaration"
+     ]
+    },
+    {
+     "n": 5,
+     "headline": "FEMA denies New Mexico flood disaster request",
+     "text": "FEMA turned down New Mexico's request for a major disaster declaration for Oct. 22-30 storms, flooding and a tornado, the governor's office said. FEMA's letter said extra federal aid was not warranted. The state puts recovery costs at $200 million to $300 million and plans to appeal. Why it matters: a declaration would unlock FEMA aid for households and local governments. San Juan County reports 836 damaged properties.",
+     "region": "New Mexico, US",
+     "radar": true,
+     "outlets": [
+      "Source NM",
+      "Santa Fe New Mexican",
+      "KRQE",
+      "NPR"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "label": "Thursday, December 3, 2026",

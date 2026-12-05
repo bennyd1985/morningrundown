@@ -1,6 +1,6 @@
 {
  "site": "https://bennyd1985.github.io/morningrundown/",
- "count": 8,
+ "count": 9,
  "regions": [
   "Bangladesh",
   "Brazil",
@@ -10,11 +10,13 @@
   "Climate",
   "DR Congo",
   "Europe",
+  "Fiji, Pacific",
   "Indonesia",
   "Israel",
   "Middle East",
   "Nepal",
   "New Mexico, US",
+  "Pakistan",
   "Papua New Guinea",
   "Philippines",
   "Science",
@@ -29,6 +31,80 @@
   "Vietnam"
  ],
  "days": [
+  {
+   "date": "2026-12-05",
+   "label": "Saturday, December 5, 2026",
+   "teaser": "The US unexpectedly lost 6,000 jobs in November, John Bolton gets six months in prison, and militants hold hostages at a Pakistan mine.",
+   "url": "days/2026-12-05.html",
+   "stories": [
+    {
+     "n": 1,
+     "headline": "US unexpectedly sheds 6,000 jobs",
+     "text": "US employers cut 6,000 jobs in November, the Labor Department said Friday. Economists polled by Reuters and Bloomberg expected about 90,000 added. The unemployment rate fell to 4% from 4.1%. Revisions cut 78,000 jobs from September and October totals. The report comes ahead of next week's Federal Reserve meeting on interest rates.",
+     "region": "US Economy",
+     "radar": false,
+     "outlets": [
+      "BBC",
+      "AP",
+      "CNBC",
+      "Morningstar"
+     ]
+    },
+    {
+     "n": 2,
+     "headline": "Militants seize hostages at Pakistan mine",
+     "text": "Five people were killed in an attack on the Reko Diq copper and gold project in Balochistan, the province's chief minister said Saturday. He said more than 950 people were secured and about two dozen remained held, including foreigners. Australia says at least two are Australian. The Balochistan Liberation Front, a separatist group, claimed responsibility. Canada's Barrick, which runs the project, confirmed the attack.",
+     "region": "Pakistan",
+     "radar": false,
+     "outlets": [
+      "BBC",
+      "AP",
+      "Al Jazeera with AFP and Reuters",
+      "Dawn"
+     ]
+    },
+    {
+     "n": 3,
+     "headline": "John Bolton sentenced to six months",
+     "text": "A federal judge in Maryland sentenced former national security adviser John Bolton Friday for unlawfully retaining classified information. Bolton pleaded guilty in June and told the court he was sorry. Prosecutors had asked for five years. He also faces a previously agreed $2.25 million fine and must report to prison on Feb. 8.",
+     "region": "United States",
+     "radar": false,
+     "outlets": [
+      "BBC",
+      "ABC News",
+      "AP",
+      "Justice Department release"
+     ]
+    },
+    {
+     "n": 4,
+     "headline": "Tunnel fire in China kills at least 26",
+     "text": "A truck caught fire late Friday in the Jikeng Tunnel in Fujian province, Chinese state media reported. At least 26 died as of Saturday. State media said a tyre caught fire and spread to the cargo. Most of those who died were on a bus behind the truck. The truck driver was detained and officials are investigating the cause.",
+     "region": "China",
+     "radar": false,
+     "outlets": [
+      "BBC",
+      "The Guardian with agencies",
+      "AP",
+      "Xinhua"
+     ]
+    },
+    {
+     "n": 5,
+     "headline": "Fiji's drought strains most water sources",
+     "text": "Fiji officials say 29 of the Water Authority of Fiji's 44 water sources are under significant pressure as an El Niño drought continues. A government report found 92 communities had run out of water. Officials may limit large events and open burning in affected areas. Why it matters: the WMO expects this record El Niño to last into 2027, and several Pacific nations have declared emergencies.",
+     "region": "Fiji, Pacific",
+     "radar": true,
+     "outlets": [
+      "FBC News",
+      "Fiji Sun",
+      "The Fiji Times",
+      "RNZ Pacific",
+      "NEOC Situation Report 11 via ReliefWeb"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "label": "Friday, December 4, 2026",
